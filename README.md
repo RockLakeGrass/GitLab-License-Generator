@@ -22,6 +22,11 @@ The image will be deleted after you log out the terminal.
 ## Usage
 
 - Create `license_generator.rb` and write the content in [license_generator.rb](./license_generator.rb)
+- Change your name, company and email address that you want to be displayed.
 - Run `ruby license_generator.rb`, this will produce three files: `GitLabBV.gitlab-license`, `license_key`, and `license_key.pub`.
 - Replace `/opt/gitlab/embedded/service/gitlab-rails/.license_encryption_key.pub` with `license_key.pub`.
 - Enter the content of `GitLabBV.gitlab-license`, its your generated license.
+
+## Disclaimer
+
+Do not use it in any commercial or production environment. It is for development and learning purpose only.
